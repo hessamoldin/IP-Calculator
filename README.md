@@ -2,7 +2,7 @@
 ## Screenshot
 
 <p align="center">
-  <img src="docs/images/subnet-calculator.png" alt="IP Calculator Screenshot" width="900">
+  <img src="docs/images/IP-Calc.png" alt="IP Calculator Screenshot" width="900">
 </p>
 
 FastAPI backend (Python `ipaddress`) + Next.js frontend (App Router, TypeScript) + SQLite history.
